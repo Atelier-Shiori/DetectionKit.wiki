@@ -6,4 +6,5 @@ To add a new player, just add the following before the "]"
 {
 "player_name":"<Player Name Here>",
 "process_name":"<Process Name Here>"
-}```
+}
+```
